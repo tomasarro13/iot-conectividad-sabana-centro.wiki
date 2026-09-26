@@ -156,7 +156,7 @@ sabana/chia/planta-norte/nodo02/cmd/umbral ← downlink
 
 ## 4. Ecosistema IoT
 
-![Ecosistema IoT](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/ecosistema-iot.svg)
+![Ecosistema IoT](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/ecosistema-iot.svg)
 
 ### 4.1 Dispositivos
 
@@ -190,7 +190,7 @@ Navegador contra el tablero por HTTPS y notificaciones al celular del operador. 
 
 ### 5.1 Topología implementada
 
-![Topología con los dispositivos colocados](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/01-topologia-dispositivos.png)
+![Topología con los dispositivos colocados](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/01-topologia-dispositivos.png)
 
 ```
    SEDE CHÍA  192.168.10.0/24              NUBE  200.1.1.0/24
@@ -330,7 +330,7 @@ write memory
 
 Verificación de la tabla de enrutamiento en R-Nube:
 
-![show ip route en R-Nube](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/11-show-ip-route-rnube.png)
+![show ip route en R-Nube](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/11-show-ip-route-rnube.png)
 
 Las dos rutas estáticas (`S`) hacia las sedes y las tres redes conectadas (`C`) confirman que la capa 3 está completa.
 
@@ -338,15 +338,15 @@ Las dos rutas estáticas (`S`) hacia las sedes y las tres redes conectadas (`C`)
 
 El SBC-PT no trae *User Apps Manager* en su escritorio:
 
-![Desktop del SBC sin User Apps Manager](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/04-desktop-sbc-sin-userapps.png)
+![Desktop del SBC sin User Apps Manager](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/04-desktop-sbc-sin-userapps.png)
 
 La ruta correcta es la pestaña **Programming → New → Global Script Project → MQTT Broker (Python) → Create → Install to Desktop**:
 
-![Creación del proyecto del broker](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/05-create-project-broker.png)
+![Creación del proyecto del broker](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/05-create-project-broker.png)
 
 Tras reabrir el dispositivo, la aplicación aparece en el escritorio y se activa con el servicio en **On**:
 
-![Broker MQTT activo](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/06-broker-activo.png)
+![Broker MQTT activo](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/06-broker-activo.png)
 
 ### 5.5 Autenticación por nodo
 
@@ -363,7 +363,7 @@ Se implementó la credencial única por dispositivo que describe el diseño, usa
 
 Cada nodo ejecuta **MQTT Client** apuntando a `200.1.1.10:1883` con su credencial propia:
 
-![Cliente conectado y usuarios autorizados](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/08-cliente-conectado.png)
+![Cliente conectado y usuarios autorizados](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/08-cliente-conectado.png)
 
 ### 5.7 Publicación y suscripción con comodines
 
@@ -387,7 +387,7 @@ Durante la implementación se documentaron **seis incidentes reales**. Cada uno 
 
 ### Caso 1 · El router entra al diálogo de configuración inicial
 
-![Diálogo de configuración inicial del router](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/02-dialogo-inicial-router.png)
+![Diálogo de configuración inicial del router](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/02-dialogo-inicial-router.png)
 
 **Síntoma.** Al abrir el CLI, el router pregunta por el asistente de configuración y queda atrapado pidiendo `enable secret` repetidamente.
 
@@ -413,7 +413,7 @@ Durante la implementación se documentaron **seis incidentes reales**. Cada uno 
 
 ### Caso 3 · El nodo no recibe dirección por DHCP
 
-![Nodo sin dirección IP](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/03-nodo-sin-ip.png)
+![Nodo sin dirección IP](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/03-nodo-sin-ip.png)
 
 **Síntoma.** `ipconfig` en Nodo-Chia-01 devuelve `0.0.0.0` en `FastEthernet0`, pese a que el pool DHCP estaba configurado y el enlace verde.
 
@@ -427,7 +427,7 @@ Durante la implementación se documentaron **seis incidentes reales**. Cada uno 
 
 ### Caso 4 · Se instaló el broker en un nodo por error
 
-![Broker instalado por error en el nodo](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/07-error-broker-en-nodo.png)
+![Broker instalado por error en el nodo](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/07-error-broker-en-nodo.png)
 
 **Síntoma.** Nodo-Chia-01 muestra la interfaz de *MQTT Broker* con la sección *Authorized Users*, en lugar de la de cliente.
 
@@ -441,13 +441,13 @@ Durante la implementación se documentaron **seis incidentes reales**. Cada uno 
 
 ### Caso 5 · `ping` falla pero `tracert` y MQTT funcionan
 
-![ping falla mientras tracert completa](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/09-ping-falla-tracert-ok.png)
+![ping falla mientras tracert completa](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/09-ping-falla-tracert-ok.png)
 
 **Síntoma.** Desde Nodo-Chia-01, `ping 200.1.1.10` devuelve 100 % de pérdida. Sin embargo, `tracert 200.1.1.10` completa los tres saltos correctamente y el cliente MQTT logra conectarse al broker.
 
 **Diagnóstico.** Este fue el caso más instructivo. La prueba diferenciada acotó el problema:
 
-![Pings diferenciados por destino](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/imagenes/10-pings-diferenciados.png)
+![Pings diferenciados por destino](https://raw.githubusercontent.com/tomasarro13/iot-conectividad-sabana-centro/main/wiki-ra2.3/imagenes/10-pings-diferenciados.png)
 
 | Destino | Resultado | Interpretación |
 |---|---|---|
