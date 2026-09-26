@@ -498,4 +498,4 @@ Ningún simulador reproduce todo. Declarar qué quedó fuera es parte del rigor 
 - ANE / MinTIC. Cuadro Nacional de Atribución de Bandas de Frecuencia (bandas ISM en Colombia).
 - IDEAM. Red hidrometeorológica nacional.
 
-> Completar con las fuentes efectivamente consultadas por el equipo antes de la entrega.
+**Archivo de la simulación:** [red-sabana-centro.pkt](https://github.com/tomasarro13/iot-conectividad-sabana-centro/main/packettracer/red-sabana-centro.pkt)
